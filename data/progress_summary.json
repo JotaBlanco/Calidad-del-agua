@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-28T15:43:01Z",
-  "municipios_completados": 8113,
+  "actualizado": "2026-11-29T15:45:33Z",
+  "municipios_completados": 7904,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -242,17 +242,17 @@
     },
     "48": {
       "nombre": "Vizcaya",
-      "completados": 108,
+      "completados": 112,
       "total": 112
     },
     "49": {
       "nombre": "Zamora",
-      "completados": 234,
+      "completados": 248,
       "total": 248
     },
     "50": {
       "nombre": "Zaragoza",
-      "completados": 293,
+      "completados": 66,
       "total": 293
     },
     "51": {
