@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T05:51:51Z",
-  "municipios_completados": 8097,
+  "actualizado": "2026-12-04T08:37:55Z",
+  "municipios_completados": 8128,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -127,7 +127,7 @@
     },
     "25": {
       "nombre": "Lleida",
-      "completados": 217,
+      "completados": 231,
       "total": 231
     },
     "26": {
@@ -137,7 +137,7 @@
     },
     "27": {
       "nombre": "Lugo",
-      "completados": 67,
+      "completados": 64,
       "total": 67
     },
     "28": {
@@ -252,7 +252,7 @@
     },
     "50": {
       "nombre": "Zaragoza",
-      "completados": 273,
+      "completados": 293,
       "total": 293
     },
     "51": {
