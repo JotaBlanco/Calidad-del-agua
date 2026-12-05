@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T08:37:55Z",
-  "municipios_completados": 8128,
+  "actualizado": "2026-12-05T16:04:55Z",
+  "municipios_completados": 8004,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -137,7 +137,7 @@
     },
     "27": {
       "nombre": "Lugo",
-      "completados": 64,
+      "completados": 67,
       "total": 67
     },
     "28": {
@@ -147,7 +147,7 @@
     },
     "29": {
       "nombre": "Málaga",
-      "completados": 103,
+      "completados": 24,
       "total": 103
     },
     "30": {
@@ -167,7 +167,7 @@
     },
     "33": {
       "nombre": "Asturias",
-      "completados": 78,
+      "completados": 30,
       "total": 78
     },
     "34": {
