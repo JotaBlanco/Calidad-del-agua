@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T16:55:39Z",
-  "municipios_completados": 8095,
+  "actualizado": "2026-12-08T18:38:53Z",
+  "municipios_completados": 8098,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -77,7 +77,7 @@
     },
     "15": {
       "nombre": "Coruña (A)",
-      "completados": 88,
+      "completados": 93,
       "total": 93
     },
     "16": {
@@ -147,7 +147,7 @@
     },
     "29": {
       "nombre": "Málaga",
-      "completados": 72,
+      "completados": 103,
       "total": 103
     },
     "30": {
@@ -162,7 +162,7 @@
     },
     "32": {
       "nombre": "Ourense",
-      "completados": 92,
+      "completados": 59,
       "total": 92
     },
     "33": {
