@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-08T18:38:53Z",
-  "municipios_completados": 8098,
+  "actualizado": "2026-12-09T20:13:04Z",
+  "municipios_completados": 8085,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
   "provincias": {
     "1": {
       "nombre": "Alava",
-      "completados": 51,
+      "completados": 25,
       "total": 51
     },
     "2": {
@@ -162,7 +162,7 @@
     },
     "32": {
       "nombre": "Ourense",
-      "completados": 59,
+      "completados": 92,
       "total": 92
     },
     "33": {
@@ -182,7 +182,7 @@
     },
     "36": {
       "nombre": "Pontevedra",
-      "completados": 61,
+      "completados": 41,
       "total": 61
     },
     "37": {
