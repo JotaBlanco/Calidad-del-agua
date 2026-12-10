@@ -1,7 +1,7 @@
 {
   "_comentario": "Fecha de la última pasada completa por provincia. Lo escribe scripts/select_provinces.py --stamp y se commitea cada noche, para que la rotación sobreviva al borrado de la caché de Actions.",
   "ultima_pasada": {
-    "1": "2026-10-15",
+    "1": "2026-12-10",
     "2": "2026-10-17",
     "3": "2026-10-19",
     "4": "2026-10-23",
@@ -36,7 +36,7 @@
     "33": "2026-12-07",
     "34": "2026-11-12",
     "35": "2026-11-17",
-    "36": "2026-10-15",
+    "36": "2026-12-10",
     "37": "2026-11-16",
     "38": "2026-11-19",
     "39": "2026-10-29",
