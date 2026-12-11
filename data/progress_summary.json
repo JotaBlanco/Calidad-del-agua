@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T22:17:02Z",
-  "municipios_completados": 8082,
+  "actualizado": "2026-12-11T23:31:34Z",
+  "municipios_completados": 7904,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -12,12 +12,12 @@
     },
     "2": {
       "nombre": "Albacete",
-      "completados": 38,
+      "completados": 87,
       "total": 87
     },
     "3": {
       "nombre": "Alicante/Alacant",
-      "completados": 141,
+      "completados": 55,
       "total": 141
     },
     "4": {
@@ -27,7 +27,7 @@
     },
     "5": {
       "nombre": "Avila",
-      "completados": 248,
+      "completados": 107,
       "total": 248
     },
     "6": {
