@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T03:05:07Z",
-  "municipios_completados": 8042,
+  "actualizado": "2026-12-16T18:57:32Z",
+  "municipios_completados": 8092,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -22,7 +22,7 @@
     },
     "4": {
       "nombre": "Almería",
-      "completados": 47,
+      "completados": 64,
       "total": 103
     },
     "5": {
@@ -37,7 +37,7 @@
     },
     "7": {
       "nombre": "Balears (Illes)",
-      "completados": 51,
+      "completados": 67,
       "total": 67
     },
     "8": {
@@ -57,7 +57,7 @@
     },
     "11": {
       "nombre": "Cádiz",
-      "completados": 28,
+      "completados": 45,
       "total": 45
     },
     "12": {
