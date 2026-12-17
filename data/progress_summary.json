@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T18:57:32Z",
-  "municipios_completados": 8092,
+  "actualizado": "2026-12-17T13:54:33Z",
+  "municipios_completados": 7864,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -22,7 +22,7 @@
     },
     "4": {
       "nombre": "Almería",
-      "completados": 64,
+      "completados": 77,
       "total": 103
     },
     "5": {
@@ -42,7 +42,7 @@
     },
     "8": {
       "nombre": "Barcelona",
-      "completados": 311,
+      "completados": 70,
       "total": 311
     },
     "9": {
