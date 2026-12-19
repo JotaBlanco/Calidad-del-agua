@@ -79,5 +79,14 @@
     <script src="js/puntolist.js?v=5"></script>
     <script src="js/detail.js?v=5"></script>
     <script src="js/app.js?v=5"></script>
+    <!-- Contador de visitas: suma 1 por carga en un contador público de Abacus
+         (sin cookies ni datos del visitante). El histórico diario lo apunta el
+         workflow update-data en data/visitas.csv. No cuenta en local. -->
+    <script>
+      if (location.hostname === 'jotablanco.github.io') {
+        fetch('https://abacus.jasoncameron.dev/hit/jotablanco-calidad-del-agua/dashboard',
+              { keepalive: true }).catch(function () {});
+      }
+    </script>
 </body>
 </html>

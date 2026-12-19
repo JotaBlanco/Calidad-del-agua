@@ -307,6 +307,41 @@ jobs:
                 f"({summary['csvs_vacios']} vacíos)")
           PY
 
+      # The dashboard bumps a public Abacus counter on every page load (see
+      # docs/dashboard/index.html).  Abacus only keeps the running total, so
+      # this appends one row per night to get visits per day.  Best effort: a
+      # third-party service being down must never fail the publish.
+      - name: Record visit counter
+        if: always()
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import csv, datetime, json, pathlib, urllib.error, urllib.request
+
+          URL = "https://abacus.jasoncameron.dev/get/jotablanco-calidad-del-agua/dashboard"
+          try:
+              total = int(json.load(urllib.request.urlopen(URL, timeout=20))["value"])
+          except urllib.error.HTTPError as e:
+              if e.code != 404:
+                  raise
+              total = 0   # counter not created yet: nobody has visited
+
+          path = pathlib.Path("data/visitas.csv")
+          rows = []
+          if path.exists():
+              with path.open(newline="", encoding="utf-8") as f:
+                  rows = list(csv.DictReader(f))
+          today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+          rows = [r for r in rows if r["fecha"] != today]
+          previous = int(rows[-1]["total"]) if rows else 0
+          rows.append({"fecha": today, "total": total, "nuevas": max(total - previous, 0)})
+          with path.open("w", newline="", encoding="utf-8") as f:
+              out = csv.DictWriter(f, fieldnames=["fecha", "total", "nuevas"])
+              out.writeheader()
+              out.writerows(rows)
+          print(f"{today}: {total} visitas en total, {rows[-1]['nuevas']} nuevas")
+          PY
+
       # Committing docs/dashboard/data/ is what publishes: a push to main with
       # changes under docs/ triggers the Pages build.  The commit also resets
       # the 60-day clock GitHub uses to disable cron workflows on quiet repos,
@@ -317,7 +352,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Any of these can be absent when an earlier step was skipped.
-          for path in docs/dashboard/data data/progress_summary.json data/refresh_state.json; do
+          for path in docs/dashboard/data data/progress_summary.json data/refresh_state.json data/visitas.csv; do
             if [ -e "$path" ]; then git add "$path"; fi
           done
 
