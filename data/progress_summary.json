@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T13:20:41Z",
-  "municipios_completados": 7809,
+  "actualizado": "2026-12-20T13:30:20Z",
+  "municipios_completados": 7929,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -42,12 +42,12 @@
     },
     "8": {
       "nombre": "Barcelona",
-      "completados": 200,
+      "completados": 280,
       "total": 311
     },
     "9": {
       "nombre": "Burgos",
-      "completados": 160,
+      "completados": 232,
       "total": 371
     },
     "10": {
@@ -62,7 +62,7 @@
     },
     "12": {
       "nombre": "Castellón/Castelló",
-      "completados": 135,
+      "completados": 103,
       "total": 135
     },
     "13": {
