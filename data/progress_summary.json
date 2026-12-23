@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T14:17:38Z",
-  "municipios_completados": 7996,
+  "actualizado": "2026-12-23T14:12:45Z",
+  "municipios_completados": 8095,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -47,7 +47,7 @@
     },
     "9": {
       "nombre": "Burgos",
-      "completados": 358,
+      "completados": 371,
       "total": 371
     },
     "10": {
@@ -67,7 +67,7 @@
     },
     "13": {
       "nombre": "Ciudad Real",
-      "completados": 47,
+      "completados": 94,
       "total": 102
     },
     "14": {
@@ -197,7 +197,7 @@
     },
     "39": {
       "nombre": "Cantabria",
-      "completados": 35,
+      "completados": 74,
       "total": 102
     },
     "40": {
