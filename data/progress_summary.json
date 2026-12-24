@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T14:12:45Z",
-  "municipios_completados": 8095,
+  "actualizado": "2026-12-24T14:14:49Z",
+  "municipios_completados": 8001,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -67,7 +67,7 @@
     },
     "13": {
       "nombre": "Ciudad Real",
-      "completados": 94,
+      "completados": 102,
       "total": 102
     },
     "14": {
@@ -82,7 +82,7 @@
     },
     "16": {
       "nombre": "Cuenca",
-      "completados": 238,
+      "completados": 108,
       "total": 238
     },
     "17": {
@@ -197,7 +197,7 @@
     },
     "39": {
       "nombre": "Cantabria",
-      "completados": 74,
+      "completados": 102,
       "total": 102
     },
     "40": {
