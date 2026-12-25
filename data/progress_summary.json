@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T14:14:49Z",
-  "municipios_completados": 8001,
+  "actualizado": "2026-12-25T14:27:23Z",
+  "municipios_completados": 7981,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -82,12 +82,12 @@
     },
     "16": {
       "nombre": "Cuenca",
-      "completados": 108,
+      "completados": 235,
       "total": 238
     },
     "17": {
       "nombre": "Girona",
-      "completados": 221,
+      "completados": 74,
       "total": 221
     },
     "18": {
