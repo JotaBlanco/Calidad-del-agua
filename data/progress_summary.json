@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T14:11:40Z",
-  "municipios_completados": 8078,
+  "actualizado": "2026-12-28T15:14:01Z",
+  "municipios_completados": 8120,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -72,7 +72,7 @@
     },
     "14": {
       "nombre": "Córdoba",
-      "completados": 42,
+      "completados": 66,
       "total": 77
     },
     "15": {
@@ -87,7 +87,7 @@
     },
     "17": {
       "nombre": "Girona",
-      "completados": 208,
+      "completados": 221,
       "total": 221
     },
     "18": {
@@ -102,7 +102,7 @@
     },
     "20": {
       "nombre": "Guipúzcoa",
-      "completados": 83,
+      "completados": 88,
       "total": 88
     },
     "21": {
