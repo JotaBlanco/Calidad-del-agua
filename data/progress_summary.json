@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T15:14:01Z",
-  "municipios_completados": 8120,
+  "actualizado": "2026-12-29T14:57:07Z",
+  "municipios_completados": 8007,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -72,7 +72,7 @@
     },
     "14": {
       "nombre": "Córdoba",
-      "completados": 66,
+      "completados": 77,
       "total": 77
     },
     "15": {
@@ -92,7 +92,7 @@
     },
     "18": {
       "nombre": "Granada",
-      "completados": 174,
+      "completados": 50,
       "total": 174
     },
     "19": {
