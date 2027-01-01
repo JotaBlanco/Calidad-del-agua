@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T14:48:06Z",
-  "municipios_completados": 8071,
+  "actualizado": "2027-01-01T12:02:48Z",
+  "municipios_completados": 8131,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -92,7 +92,7 @@
     },
     "18": {
       "nombre": "Granada",
-      "completados": 151,
+      "completados": 174,
       "total": 174
     },
     "19": {
@@ -117,7 +117,7 @@
     },
     "23": {
       "nombre": "Jaén",
-      "completados": 95,
+      "completados": 97,
       "total": 97
     },
     "24": {
@@ -142,7 +142,7 @@
     },
     "28": {
       "nombre": "Madrid",
-      "completados": 144,
+      "completados": 179,
       "total": 179
     },
     "29": {
