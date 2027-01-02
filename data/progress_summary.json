@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T12:02:48Z",
-  "municipios_completados": 8131,
+  "actualizado": "2027-01-02T14:33:17Z",
+  "municipios_completados": 7835,
   "municipios_totales": 8131,
   "csvs": 7569,
   "csvs_vacios": 0,
@@ -122,7 +122,7 @@
     },
     "24": {
       "nombre": "León",
-      "completados": 211,
+      "completados": 48,
       "total": 211
     },
     "25": {
@@ -157,7 +157,7 @@
     },
     "31": {
       "nombre": "Navarra",
-      "completados": 272,
+      "completados": 139,
       "total": 272
     },
     "32": {
